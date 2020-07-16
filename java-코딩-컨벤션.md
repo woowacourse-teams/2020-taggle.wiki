@@ -13,3 +13,4 @@ public Class Taggle {
 
 ## 프로덕션 코드 컨벤션 
 - [객체 지향 생활 체조 9원칙](https://developerfarm.wordpress.com/2012/02/03/object_calisthenics_summary/)을 지킨다.
+- DTO, Entity 필드 제외한 모든 곳에 final을 사용한다
