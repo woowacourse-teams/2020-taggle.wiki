@@ -7,6 +7,9 @@
 
 ## 개발 환경
 - [기술 스택](기술-스택)
+
+## 컨벤션
 - [코딩 컨벤션](코딩-컨벤션)
 - [PR 제출 전 체크 리스트](PR-제출-전-체크-리스트)
 - [도메인 설계](https://drive.google.com/file/d/1WRJXnU5PR6PTwdV6cq2N97IaFq8pXlJe/view)
+- [깃 컨벤션](깃-컨벤션)
