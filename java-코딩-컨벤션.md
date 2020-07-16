@@ -1,0 +1,15 @@
+## 패키지 
+- 기능 단위로 패키지를 생성한다.
+
+## 어노테이션 순서
+- 중요한 어노테이션이 아래에 위치 한다.
+```
+@"Lombok Annotation"
+@"Spring Annotation"
+@"Custom Annotation"
+public Class Taggle {
+}
+```
+
+## 프로덕션 코드 컨벤션 
+- [객체 지향 생활 체조 9원칙](https://developerfarm.wordpress.com/2012/02/03/object_calisthenics_summary/)을 지킨다.
