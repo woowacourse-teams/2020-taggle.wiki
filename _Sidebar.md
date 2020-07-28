@@ -16,6 +16,6 @@
 - [도메인 설계](https://drive.google.com/file/d/1WRJXnU5PR6PTwdV6cq2N97IaFq8pXlJe/view)
 
 ## 세팅
-- [Intelli j 설정](Intelli-j-설정)
+- [IntelliJ 설정](Intelli-j-설정)
 - [배포 환경](배포-환경)
 - [로깅 설정](로깅-설정)
