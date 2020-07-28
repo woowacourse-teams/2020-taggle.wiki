@@ -4,9 +4,9 @@
 ## 어노테이션 순서
 - 중요한 어노테이션이 아래에 위치 한다.
 ```java
-@"Lombok Annotation"
-@"Spring Annotation"
-@"Custom Annotation"
+@LombokAnnotation
+@SpringAnnotation
+@CustomAnnotation
 public class Taggle {
 }
 ```
