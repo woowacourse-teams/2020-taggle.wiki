@@ -68,11 +68,8 @@ chore(backend): JPA 관련 의존성 추가
 ### 기본 설정
 
 - upstream develop 브랜치에 merge 요청을 한다. 
-
 - reviewers: Assignees외 모든 팀원 (프론트 개발이 포함된 경우 **준 코치**도 포함한다.)
-
 - assignees: 해당 기능 작업자
-
 - milesstone: 해당 주차 스프린트 설정
 
 ### PR 메시지 
