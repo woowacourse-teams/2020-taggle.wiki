@@ -5,7 +5,7 @@
 - 브랜칭 전략으로 git-flow를 따른다.
 - release branch는 별도로 운영하지 않고 배포는 master branch에서 진행한다.
 - 각 기능단위 작업은 개인별로 fork한 저장소 내 feature 브랜치에서 진행한다.
-- 작업이 완료되면 upstream의 develop 브랜치로 PR을 보낸다.
+- 작업이 완료되면 upstream/develop 브랜치로 PR을 보낸다.
 - 리뷰가 완료된 후 merge할 때에는 squash 옵션을 적용한다.
 
 ## origin 브랜치
