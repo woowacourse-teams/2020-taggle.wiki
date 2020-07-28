@@ -12,11 +12,8 @@
 
 ### 종류
 
-```
-feature: 기능개발 브랜치 origin에서만 사용
-
-refactor: 리팩토링용 브랜치 origin에서만 사용
-```
+- feature: 기능개발 브랜치. origin에서만 사용한다.
+- refactor: 리팩토링용 브랜치. origin에서만 사용한다.
 
 ### origin 브랜치 명명법
 
@@ -47,7 +44,7 @@ test : 테스트 코드, 리팩토링 테스트 코드 추가
 chore : 빌드 업무 수정, 패키지 매니저 수정
 ```
 
-- 기능과 관련된 변경(feat)이 아닌경우, 괄호안에  frontend/backend/infra 로 어떤 영역의 작업을 했는지 명시
+- 기능과 관련된 변경이 아닌경우, 괄호안에 `frontend` / `backend` / `infra` / `chrome-extension` 으로 어떤 영역의 작업을 했는지 명시한다.
 
 ### 커밋 메시지 예시
 
