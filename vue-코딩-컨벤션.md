@@ -54,7 +54,7 @@ const person = {
 } // X
 ```
 
-- 'import/extensions': 'error', 'import/no-unresolved': 'off'
+- 'import/extensions': ['error', 'always'], 'import/no-unresolved': 'off'
 ```js
 import Person from './Person.js' // O
 import Person from './Person' // X
